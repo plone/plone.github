@@ -3,7 +3,7 @@
 Nothing here is formal. The steps are the ones Plone has used for changes like this before.
 
 1. **Feedback.** This proposal is posted on community.plone.org and announced on Discord. For about four weeks, team leads, release managers and active contributors are asked for their view, directly if they stay silent. The documentation team is asked early: the rollout touches the contributing documentation, and the "How we handle issues" section the Volto team is writing is where its own practice and this proposal meet.
-2. **Decision.** A PLIP in `plone/Products.CMFPlone`, filed with the PLIP template so the Framework Team sees it on its board, with a seconder; +1s from the people above; no opponents.
+2. **Decision.** A PLIP in `plone/Products.CMFPlone`, filed with the PLIP template so it shows up on the PLIPs board, with a seconder; +1s from the people above; no opponents.
 3. **Scripted rollout** by the organization admin: set the default labels; run the migration in dry-run mode and read the report; check the auto-add workflows of the active boards against it; set the Priority and Effort fields to public; run the migration; update the organization-level templates in `plone/.github`; switch on the monthly check; update the contributing documentation.
 4. **Teams adopt** Discussions, forms and boards at their own pace.
 
