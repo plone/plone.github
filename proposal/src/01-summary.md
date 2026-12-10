@@ -23,7 +23,7 @@ What people experience today: a reporter opens an issue and often hears nothing,
 
 This is an invitation, not a rule. An issue without labels or type stays a perfectly fine issue, as it always was in Plone. The only part that is not optional is what the organization admin does once, centrally, and that asks nothing of anyone.
 
-**Next steps.** Feedback on the forum and on Discord for about four weeks; then a PLIP-style issue in `plone/plone.github` with a seconder, +1s, and a scripted rollout (section 9).
+**Next steps.** Feedback on the forum and on Discord for about four weeks; then a PLIP in `plone/Products.CMFPlone` with a seconder, +1s, and a scripted rollout (section 9).
 
 ```{=latex}
 \newpage
