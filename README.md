@@ -44,7 +44,11 @@ Private repositories are never read or written.
 
 ## Discussion
 
-The proposal is discussed on the Plone community forum (link added when
-posted; the post itself is [`proposal/forum-post.md`](proposal/forum-post.md)).
-Feedback as issues or pull requests here is welcome too. The PDF of each
-proposal version is attached to a GitHub release tagged `proposal-v*`.
+- PLIP: [Products.CMFPlone #4428](https://github.com/plone/Products.CMFPlone/issues/4428)
+- Forum thread: [Proposal: fewer labels, a lighter process for Plone's issue trackers](https://community.plone.org/t/proposal-fewer-labels-a-lighter-process-for-plones-issue-trackers/23308)
+- The PDF of each proposal version is attached to a GitHub release tagged
+  `proposal-v*`; the PLIP links
+  [proposal-v3](https://github.com/plone/plone.github/releases/tag/proposal-v3).
+
+Feedback is welcome on the PLIP, in the forum thread, or as issues and pull
+requests here.
